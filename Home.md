@@ -1,4 +1,15 @@
 Welcome to the CyberGames wiki!
 
-Состава страниц: [mindmeister Архитектура](https://www.mindmeister.com/2073871350?t=YGQ1WTRJD7)
-Архитектура БД: [mindmeister БД](https://www.mindmeister.com/2074249033?t=69WSyEgMWV)
+> Сайт предназначен для автоматического проведения турниров по компьютерным играм
+
+> Функционал Регистрация и сбор учатников Организация команд
+
+> Регистрация команд на турниры Автоматическое проведение проведение
+
+
+
+
+1. Состава страниц: [Архитектура](https://www.mindmeister.com/2073871350?t=YGQ1WTRJD7)
+
+1. Архитектура БД: [БД](https://www.mindmeister.com/2074249033?t=69WSyEgMWV)
+
