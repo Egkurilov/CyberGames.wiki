@@ -10,6 +10,8 @@ Welcome to the CyberGames wiki!
 
 
 
+***
+
 * Состава страниц: [Архитектура](https://www.mindmeister.com/2073871350?t=YGQ1WTRJD7)
 
 * Архитектура БД: [БД](https://www.mindmeister.com/2074249033?t=69WSyEgMWV)
