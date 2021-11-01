@@ -1,8 +1,14 @@
 Welcome to the CyberGames wiki!
 
 **Сайт предназначен для автоматического проведения турниров по компьютерным играм**
+## Ссылки
+* Состава страниц: [Архитектура](https://www.mindmeister.com/2073871350?t=YGQ1WTRJD7)
+* Архитектура БД: [БД](https://www.mindmeister.com/2074249033?t=69WSyEgMWV)
+* Организационные задачи: [OrgBoard](https://github.com/Egkurilov/CyberGames/projects/5)
+* Задачи разработки: [TaskList](https://github.com/Egkurilov/CyberGames/projects/5)
 
-Функционал:  
+
+## Функционал:  
 1. Регистрация и сбор учаcтников 
 2. Организация участников в команды
 3. Регистрация команд на турниры
@@ -46,7 +52,4 @@ Welcome to the CyberGames wiki!
 
 ***
 
-* Состава страниц: [Архитектура](https://www.mindmeister.com/2073871350?t=YGQ1WTRJD7)
-
-* Архитектура БД: [БД](https://www.mindmeister.com/2074249033?t=69WSyEgMWV)
 
